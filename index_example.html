@@ -523,7 +523,7 @@
                         if (labels.includes(item.label)) {
                             if (labels.includes("Sev: Outage")) {
                                 severity = Math.max(severity, 3);
-                            } else if (labels.includes("Sev: Degraded")) {
+                            } else if (labels.includes("Sev: Disruption")) {
                                 severity = Math.max(severity, 2);
                             } else if (labels.includes("Sev: Maintenance")) {
                                 severity = Math.max(severity, 1);
@@ -544,7 +544,7 @@
                     } else if (severity === 2) {
                         state = "degraded";
                         icon = "!";
-                        labelText = "Degraded";
+                        labelText = "Disruption";
                     } else if (severity === 1) {
                         state = "maintenance";
                         icon = wrenchSvg(13);
@@ -590,7 +590,7 @@
                 if (
                     item.labels.includes("Sev: Maintenance") &&
                     !item.labels.includes("Sev: Outage") &&
-                    !item.labels.includes("Sev: Degraded")
+                    !item.labels.includes("Sev: Disruption")
                 ) {
                     maintenanceItems.push(item);
                 } else {

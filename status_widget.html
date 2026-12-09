@@ -42,7 +42,7 @@
         flex-shrink: 0;
     }
 
-    /* Degraded State */
+    /* Disruption State */
     #bard-it-status.is-degraded {
         border-color: #fef08a;
         border-left-color: #eab308;
@@ -90,10 +90,10 @@
                     const affectsIT = labels.some(name => name.startsWith("IT:"));
                     if (!affectsIT) return;
 
-                    // Ignore planned maintenance unless also tagged as Degraded/Outage
+                    // Ignore planned maintenance unless also tagged as Disruption/Outage
                     if (
                         labels.includes("Sev: Maintenance") &&
-                        !labels.includes("Sev: Degraded") &&
+                        !labels.includes("Sev: Disruption") &&
                         !labels.includes("Sev: Outage")
                     ) {
                         return;
@@ -102,7 +102,7 @@
                     if (labels.includes("Sev: Outage")) {
                         severity = Math.max(severity, 2);
                     } else {
-                        // Defaults to degraded for Sev: Degraded or unlabeled active IT issues
+                        // Defaults to degraded for Sev: Disruption or unlabeled active IT issues
                         severity = Math.max(severity, 1);
                     }
                 });
