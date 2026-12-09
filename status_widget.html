@@ -43,14 +43,14 @@
     }
 
     /* Disruption State */
-    #bard-it-status.is-degraded {
+    #bard-it-status.is-disruption {
         border-color: #fef08a;
         border-left-color: #eab308;
         background-color: #fefce8;
         color: #854d0e;
     }
 
-    #bard-it-status.is-degraded .bard-status-icon {
+    #bard-it-status.is-disruption .bard-status-icon {
         background-color: #eab308;
     }
 
@@ -81,7 +81,7 @@
             return res.json();
         })
         .then(issues => {
-            let severity = 0; // 0 = operational, 1 = degraded, 2 = outage
+            let severity = 0; // 0 = operational, 1 = disruption, 2 = outage
 
             issues
                 .filter(i => !i.pull_request && i.state === "open")
@@ -102,21 +102,21 @@
                     if (labels.includes("Sev: Outage")) {
                         severity = Math.max(severity, 2);
                     } else {
-                        // Defaults to degraded for Sev: Disruption or unlabeled active IT issues
+                        // Defaults to disruption for Sev: Disruption or unlabeled active IT issues
                         severity = Math.max(severity, 1);
                     }
                 });
 
-            widget.classList.remove("is-degraded", "is-outage");
+            widget.classList.remove("is-disruption", "is-outage");
 
             if (severity === 2) {
                 widget.classList.add("is-outage");
                 iconEl.textContent = "✕";
                 labelEl.textContent = "Bard IT: outage";
             } else if (severity === 1) {
-                widget.classList.add("is-degraded");
+                widget.classList.add("is-disruption");
                 iconEl.textContent = "!";
-                labelEl.textContent = "Bard IT: degraded";
+                labelEl.textContent = "Bard IT: disruption";
             } else {
                 iconEl.textContent = "✓";
                 labelEl.textContent = "Bard IT: operational";
