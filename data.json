@@ -164,9 +164,9 @@
     "locked": false,
     "assignees": [],
     "milestone": null,
-    "comments": 0,
+    "comments": 1,
     "created_at": "2026-12-09T18:21:51Z",
-    "updated_at": "2026-12-09T18:44:40Z",
+    "updated_at": "2026-12-09T19:21:55Z",
     "closed_at": null,
     "assignee": null,
     "author_association": "COLLABORATOR",
@@ -207,7 +207,13 @@
     "performed_via_github_app": null,
     "state_reason": null,
     "pinned_comment": null,
-    "comment_list": []
+    "comment_list": [
+      {
+        "body": "Reports related to advising / academics have been individually restored.  Overall issue is not yet fully resolved.",
+        "created_at": "2026-12-09T19:21:55Z",
+        "updated_at": "2026-12-09T19:21:55Z"
+      }
+    ]
   },
   {
     "url": "https://api.github.com/repos/bard-ops/bard-status-backend/issues/10",
