@@ -166,8 +166,8 @@
       {
         "id": 13131883191,
         "node_id": "LA_kwDOVyM5kc8AAAADDriitw",
-        "url": "https://api.github.com/repos/bard-ops/bard-status-backend/labels/Sev:%20Degraded",
-        "name": "Sev: Degraded",
+        "url": "https://api.github.com/repos/bard-ops/bard-status-backend/labels/Sev:%20Disruption",
+        "name": "Sev: Disruption",
         "color": "fbca04",
         "default": false,
         "description": "",
