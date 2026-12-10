@@ -42,6 +42,17 @@
         "description": "",
         "archived_at": null,
         "archived_by": null
+      },
+      {
+        "id": 13131900361,
+        "node_id": "LA_kwDOVyM5kc8AAAADDrjlyQ",
+        "url": "https://api.github.com/repos/bard-ops/bard-status-backend/labels/IT:%20Applications",
+        "name": "IT: Applications",
+        "color": "47809d",
+        "default": false,
+        "description": "",
+        "archived_at": null,
+        "archived_by": null
       }
     ],
     "state": "open",
@@ -50,7 +61,7 @@
     "milestone": null,
     "comments": 0,
     "created_at": "2026-12-10T17:24:15Z",
-    "updated_at": "2026-12-10T17:24:15Z",
+    "updated_at": "2026-12-10T17:33:53Z",
     "closed_at": null,
     "assignee": null,
     "author_association": "COLLABORATOR",
