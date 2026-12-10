@@ -8,7 +8,7 @@ This site provides real-time operational visibility into core campus systems, ac
 
 ### Monitored Categories
 
-* **Information Technology:** Systems, Network, Security, Applications, Other
+* **Information Technology:** Systems, Network, Applications, Other
 * **Physical Plant:** Power, Water, Weather, Other
 
 ## Architecture
