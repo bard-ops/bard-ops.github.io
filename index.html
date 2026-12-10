@@ -584,6 +584,7 @@
                 .map(issue => ({ issue, ...parseIssueData(issue) }));
             const closedParsed = cleanIssues
                 .filter(i => i.state === "closed")
+                .sort((a, b) => new Date(b.closed_at) - new Date(a.closed_at))
                 .map(issue => ({ issue, ...parseIssueData(issue) }));
 
             const activeIncidents = [];
