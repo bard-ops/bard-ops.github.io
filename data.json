@@ -59,9 +59,9 @@
     "locked": false,
     "assignees": [],
     "milestone": null,
-    "comments": 0,
+    "comments": 1,
     "created_at": "2026-12-28T11:11:21Z",
-    "updated_at": "2026-12-28T11:16:58Z",
+    "updated_at": "2026-12-28T11:48:03Z",
     "closed_at": null,
     "assignee": null,
     "author_association": "COLLABORATOR",
@@ -102,7 +102,13 @@
     "performed_via_github_app": null,
     "state_reason": null,
     "pinned_comment": null,
-    "comment_list": []
+    "comment_list": [
+      {
+        "body": "Most SSO integrations are currently working. Expect momentary interruptions in services as diagnostics/fixes continue. ",
+        "created_at": "2026-12-28T11:48:03Z",
+        "updated_at": "2026-12-28T11:48:03Z"
+      }
+    ]
   },
   {
     "url": "https://api.github.com/repos/bard-ops/bard-status-backend/issues/13",
